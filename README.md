@@ -39,6 +39,8 @@ Fixed scope · Fixed price · **100% source code ownership**.
 - [How to Build an AI Ad Campaign in 2026 (Meta & Google)](https://theruins.in/blog/how-to-build-ai-ad-campaign-2026-meta-google)
 - [How to Build an AI Mobile App in 2026 (Flutter)](https://theruins.in/blog/how-to-build-an-ai-mobile-app-2026-step-by-step)
 - [How to Build an App with AI in 2026](https://theruins.in/blog/how-to-build-an-app-with-ai-2026)
+- [How Much Does an AI Website Cost in India? (2026)](https://theruins.in/blog/how-much-does-an-ai-website-cost-in-india-2026)
+- [AI Chatbot vs n8n WhatsApp Automation (2026)](https://theruins.in/blog/ai-chatbot-vs-n8n-whatsapp-automation-2026)
 
 ## Location & contact
 

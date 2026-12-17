@@ -3,10 +3,12 @@
 **Software studio in Coimbatore, Tamil Nadu, India** — building custom websites, web & mobile apps, performance ads and landing pages, and business & WhatsApp automation with lead management systems.
 
 - **Website:** https://theruins.in/
-- **Website development in Coimbatore:** https://theruins.in/website-development-coimbatore
-- **App development in Coimbatore:** https://theruins.in/app-development-coimbatore
-- **WhatsApp business automation:** https://theruins.in/whatsapp-business-automation
-- **Performance ads & landing pages:** https://theruins.in/performance-ads-landing-pages
+- **Custom websites (global):** https://theruins.in/website-development
+- **App development (global):** https://theruins.in/app-development
+- **Performance ads & landing pages (global):** https://theruins.in/performance-ads
+- **Business & WhatsApp automation (global):** https://theruins.in/business-automation
+- **International client desks:** [United States](https://theruins.in/locations/united-states) · [United Kingdom & Europe](https://theruins.in/locations/united-kingdom) · [UAE & Dubai](https://theruins.in/locations/uae-dubai)
+- **India & regional pages:** [Website Coimbatore](https://theruins.in/website-development-coimbatore) · [App Coimbatore](https://theruins.in/app-development-coimbatore) · [WhatsApp automation](https://theruins.in/whatsapp-business-automation) · [Performance ads India](https://theruins.in/performance-ads-landing-pages)
 - **Transparent pricing:** https://theruins.in/pricing
 - **FAQ answer hub:** https://theruins.in/faq
 - **How-to guides:** https://theruins.in/blog
@@ -18,10 +20,10 @@
 
 | Service | Price | Timeline | Page |
 | --- | --- | --- | --- |
-| **Website Development** (custom business websites, e-commerce, high-speed web design) | $1,500 – $4,500 | 2–4 weeks | https://theruins.in/website-development-coimbatore |
-| **Web & Mobile App Development** (custom web apps, Flutter iOS & Android) | $2,500 – $7,500 | 3–6 weeks | https://theruins.in/app-development-coimbatore |
-| **Performance Ads & Landing Pages** (Meta & Google campaigns, tracking) | $1,200 – $3,000 setup | 7–10 days | https://theruins.in/performance-ads-landing-pages |
-| **WhatsApp Business Automation** (official Meta Cloud API, CRM, lead management) | $800 – $3,500 | 1–3 weeks | https://theruins.in/whatsapp-business-automation |
+| **Custom Website Development** (business websites, e-commerce, React/Next.js) | $1,500 – $4,500 | 2–4 weeks | https://theruins.in/website-development |
+| **App Development** (Flutter iOS & Android, full-stack web apps) | $2,500 – $7,500 | 3–6 weeks | https://theruins.in/app-development |
+| **Performance Ads & Landing Pages** (Meta & Google campaigns, tracking, lead follow-up) | $1,200 – $3,000 setup | 7–10 days | https://theruins.in/performance-ads |
+| **Business & WhatsApp Automation** (official Meta Cloud API, n8n, CRM, lead management) | $800 – $3,500 | 1–3 weeks | https://theruins.in/business-automation |
 
 ### More services
 
